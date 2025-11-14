@@ -48,7 +48,6 @@
     is-anonymous: bool
   }
 )
-
 ;; Track donations by donor
 (define-map donor-donations
   { donor: principal, index: uint }
