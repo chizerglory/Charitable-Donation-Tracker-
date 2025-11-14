@@ -127,7 +127,6 @@
 (define-read-only (get-donation-count)
   (var-get donation-nonce)
 )
-
 ;; Get donation by donor and index
 (define-read-only (get-donor-donation (donor principal) (index uint))
   (match (map-get? donor-donations { donor: donor, index: index })
