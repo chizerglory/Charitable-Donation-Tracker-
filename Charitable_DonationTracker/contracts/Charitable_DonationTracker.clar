@@ -150,7 +150,6 @@
     (some u0)
   )
 )
-
 ;; Get donor donation count
 (define-read-only (get-donor-donation-count (donor principal))
   (match (map-get? donor-donation-count { donor: donor })
