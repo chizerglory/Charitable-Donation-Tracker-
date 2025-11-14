@@ -292,7 +292,6 @@
 )
 
 ;; Private functions
-
 ;; Update donor statistics
 (define-private (update-donor-stats (donor principal) (charity-id uint) (amount uint))
   (let
