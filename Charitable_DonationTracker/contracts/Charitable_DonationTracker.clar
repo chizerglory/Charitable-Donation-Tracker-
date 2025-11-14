@@ -36,7 +36,6 @@
   { wallet: principal }
   { charity-id: uint }
 )
-
 ;; Individual donation records
 (define-map donations
   { donation-id: uint }
