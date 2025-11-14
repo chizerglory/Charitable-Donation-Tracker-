@@ -198,7 +198,6 @@
     (ok charity-id)
   )
 )
-
 ;; Update charity status (only charity owner can deactivate)
 (define-public (update-charity-status (charity-id uint) (is-active bool))
   (let
